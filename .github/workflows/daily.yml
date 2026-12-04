@@ -1,9 +1,7 @@
 name: V3 Daily Signal
 
 on:
-  schedule:
-    # Taiwan time 08:35 = UTC 00:35, before market open.
-    - cron: "35 0 * * 1-5"
+  # 由 Cherry Studio 每個平日 08:30 觸發；成功後接續執行盤前快報。
   workflow_dispatch:
 
 jobs:
